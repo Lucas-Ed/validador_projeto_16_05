@@ -29,7 +29,7 @@ def test_idade_negativa():
 
 def test_validar_email_erro_proposital():
     # Este e-mail não possui '@', mas o assert espera True (Vai quebrar!)
-    assert validar_email("fatecararas.edu.br") is True
+    assert validar_email("fatec@araras.edu.br") is True
 
 
 def test_maioridade_erro_proposital():
